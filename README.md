@@ -23,9 +23,9 @@ Tools/Covers.command               optional: generate the AI intro image for a c
 ```
 Images/Bridal/
 Images/Arabic/
+Images/AestheticDesigns/
+Images/FigureDesigns/
 Images/Kids/
-Images/GaneshChaturthi/
-Images/IntricateFingers/
 Images/KarvaChauth/
 ```
 
@@ -34,7 +34,10 @@ Images/KarvaChauth/
 - **The cover photo** (the tile on the home page) is the file starting with `index_`,
   for example `index_bridal.jpg`. No `index_` file? The first photo alphabetically is used.
   The cover also leads its own gallery, so it opens the category.
-- Keep filenames **ASCII, no spaces, no quotes** — e.g. `bridal_hand_01.jpg`.
+- Keep filenames **ASCII, no spaces, no quotes** — e.g. `bridal_hand_01.jpg`. The camera-dump
+  names currently in the repo (`IMG_4542 2.jpg`) do contain spaces; they work because the
+  front-end percent-encodes each path segment, but they are untidy and break naive shell
+  commands. Renaming is safe — do it before a rebuild, not after.
 - Accepted: `.jpg .jpeg .png .webp`. **HEIC is skipped** (browsers cannot display it). Convert first:
 
   ```
