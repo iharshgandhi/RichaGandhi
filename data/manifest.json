@@ -1,8 +1,183 @@
 {
-  "generated": "2026-09-16T05:16:37Z",
+  "generated": "2026-09-27T17:27:11Z",
   "thumbMax": 600,
   "thumbFormat": "png",
   "categories": [
+    {
+      "slug": "aestheticdesigns",
+      "name": "Aesthetic Designs",
+      "cover": 0,
+      "images": [
+        {
+          "thumb": "Images/AestheticDesigns/thumbs/index_1.png",
+          "w": 449,
+          "h": 600,
+          "full": "Images/AestheticDesigns/index_1.jpeg",
+          "fw": 1199,
+          "fh": 1600
+        },
+        {
+          "thumb": "Images/AestheticDesigns/thumbs/IMG_1476 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/AestheticDesigns/IMG_1476 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/AestheticDesigns/thumbs/IMG_2469 2.png",
+          "w": 454,
+          "h": 600,
+          "full": "Images/AestheticDesigns/IMG_2469 2.jpg",
+          "fw": 1212,
+          "fh": 1600
+        },
+        {
+          "thumb": "Images/AestheticDesigns/thumbs/IMG_2483 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/AestheticDesigns/IMG_2483 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/AestheticDesigns/thumbs/IMG_2485 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/AestheticDesigns/IMG_2485 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/AestheticDesigns/thumbs/IMG_2489 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/AestheticDesigns/IMG_2489 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/AestheticDesigns/thumbs/IMG_2490 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/AestheticDesigns/IMG_2490 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/AestheticDesigns/thumbs/IMG_2491 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/AestheticDesigns/IMG_2491 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/AestheticDesigns/thumbs/IMG_2493 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/AestheticDesigns/IMG_2493 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/AestheticDesigns/thumbs/IMG_2496 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/AestheticDesigns/IMG_2496 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/AestheticDesigns/thumbs/IMG_4164 2.png",
+          "w": 399,
+          "h": 600,
+          "full": "Images/AestheticDesigns/IMG_4164 2.jpg",
+          "fw": 1066,
+          "fh": 1600
+        },
+        {
+          "thumb": "Images/AestheticDesigns/thumbs/IMG_4537 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/AestheticDesigns/IMG_4537 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/AestheticDesigns/thumbs/IMG_4546 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/AestheticDesigns/IMG_4546 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/AestheticDesigns/thumbs/IMG_4547 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/AestheticDesigns/IMG_4547 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/AestheticDesigns/thumbs/IMG_4548 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/AestheticDesigns/IMG_4548 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/AestheticDesigns/thumbs/IMG_4549 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/AestheticDesigns/IMG_4549 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/AestheticDesigns/thumbs/IMG_4601 2.png",
+          "w": 450,
+          "h": 600,
+          "full": "Images/AestheticDesigns/IMG_4601 2.jpg",
+          "fw": 1200,
+          "fh": 1600
+        },
+        {
+          "thumb": "Images/AestheticDesigns/thumbs/IMG_4604 2.png",
+          "w": 450,
+          "h": 600,
+          "full": "Images/AestheticDesigns/IMG_4604 2.jpg",
+          "fw": 1200,
+          "fh": 1600
+        },
+        {
+          "thumb": "Images/AestheticDesigns/thumbs/IMG_4607 2.png",
+          "w": 450,
+          "h": 600,
+          "full": "Images/AestheticDesigns/IMG_4607 2.jpg",
+          "fw": 1200,
+          "fh": 1600
+        },
+        {
+          "thumb": "Images/AestheticDesigns/thumbs/IMG_4610 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/AestheticDesigns/IMG_4610 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/AestheticDesigns/thumbs/IMG_4614 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/AestheticDesigns/IMG_4614 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        }
+      ]
+    },
     {
       "slug": "arabic",
       "name": "Arabic Designs",
@@ -14,6 +189,62 @@
           "h": 600,
           "full": "Images/Arabic/index_1.jpeg",
           "fw": 1199,
+          "fh": 1600
+        },
+        {
+          "thumb": "Images/Arabic/thumbs/042c8fd5-c08a-4d4b-bac0-aaade347bad1 2.png",
+          "w": 450,
+          "h": 600,
+          "full": "Images/Arabic/042c8fd5-c08a-4d4b-bac0-aaade347bad1 2.jpg",
+          "fw": 1200,
+          "fh": 1600
+        },
+        {
+          "thumb": "Images/Arabic/thumbs/IMG_2498 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Arabic/IMG_2498 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Arabic/thumbs/IMG_3272 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Arabic/IMG_3272 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Arabic/thumbs/IMG_3639 2.png",
+          "w": 399,
+          "h": 600,
+          "full": "Images/Arabic/IMG_3639 2.JPG",
+          "fw": 1066,
+          "fh": 1600
+        },
+        {
+          "thumb": "Images/Arabic/thumbs/IMG_3640 2.png",
+          "w": 435,
+          "h": 600,
+          "full": "Images/Arabic/IMG_3640 2.JPG",
+          "fw": 1162,
+          "fh": 1600
+        },
+        {
+          "thumb": "Images/Arabic/thumbs/IMG_4543 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Arabic/IMG_4543 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Arabic/thumbs/e51a75f9-3af1-4b12-8505-2f7ae42aa5b3 2.png",
+          "w": 450,
+          "h": 600,
+          "full": "Images/Arabic/e51a75f9-3af1-4b12-8505-2f7ae42aa5b3 2.jpg",
+          "fw": 1200,
           "fh": 1600
         }
       ]
@@ -30,34 +261,219 @@
           "full": "Images/Bridal/index_1.jpeg",
           "fw": 1199,
           "fh": 1600
-        }
-      ]
-    },
-    {
-      "slug": "ganeshchaturthi",
-      "name": "Ganesh Chaturthi",
-      "cover": 0,
-      "images": [
+        },
         {
-          "thumb": "Images/GaneshChaturthi/thumbs/index_1.png",
-          "w": 449,
+          "thumb": "Images/Bridal/thumbs/75DB82EB-532B-49ED-BA25-3BC734D577B6 2.png",
+          "w": 600,
+          "h": 337,
+          "full": "Images/Bridal/75DB82EB-532B-49ED-BA25-3BC734D577B6 2.JPG",
+          "fw": 1600,
+          "fh": 900
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_0824 2.png",
+          "w": 277,
           "h": 600,
-          "full": "Images/GaneshChaturthi/index_1.jpeg",
-          "fw": 1199,
+          "full": "Images/Bridal/IMG_0824 2.jpg",
+          "fw": 739,
           "fh": 1600
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_1461 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Bridal/IMG_1461 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_1474 2.png",
+          "w": 600,
+          "h": 340,
+          "full": "Images/Bridal/IMG_1474 2.jpg",
+          "fw": 1600,
+          "fh": 908
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_1475 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Bridal/IMG_1475 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_2228 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Bridal/IMG_2228 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_2482 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Bridal/IMG_2482 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_2492 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Bridal/IMG_2492 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_2495 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Bridal/IMG_2495 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_2497 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Bridal/IMG_2497 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_3270 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Bridal/IMG_3270 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_3271 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Bridal/IMG_3271 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_3392 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Bridal/IMG_3392 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_3538 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Bridal/IMG_3538 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_3638 2.png",
+          "w": 492,
+          "h": 600,
+          "full": "Images/Bridal/IMG_3638 2.JPG",
+          "fw": 1313,
+          "fh": 1600
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_3669 2.png",
+          "w": 457,
+          "h": 600,
+          "full": "Images/Bridal/IMG_3669 2.jpg",
+          "fw": 1220,
+          "fh": 1600
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_3673 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Bridal/IMG_3673 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_3674 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Bridal/IMG_3674 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_3825 2.png",
+          "w": 469,
+          "h": 600,
+          "full": "Images/Bridal/IMG_3825 2.jpg",
+          "fw": 1252,
+          "fh": 1600
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_3826 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Bridal/IMG_3826 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_3828 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Bridal/IMG_3828 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_4540 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Bridal/IMG_4540 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_4541 2.png",
+          "w": 341,
+          "h": 600,
+          "full": "Images/Bridal/IMG_4541 2.jpg",
+          "fw": 910,
+          "fh": 1600
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_4542 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Bridal/IMG_4542 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_4545 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Bridal/IMG_4545 2.jpg",
+          "fw": 1600,
+          "fh": 1200
         }
       ]
     },
     {
-      "slug": "intricatefingers",
-      "name": "Intricate Fingers",
+      "slug": "figuredesigns",
+      "name": "Figure Designs",
       "cover": 0,
       "images": [
         {
-          "thumb": "Images/IntricateFingers/thumbs/index_1.png",
+          "thumb": "Images/FigureDesigns/thumbs/index_1.png",
           "w": 449,
           "h": 600,
-          "full": "Images/IntricateFingers/index_1.jpeg",
+          "full": "Images/FigureDesigns/index_1.jpeg",
           "fw": 1199,
           "fh": 1600
         }
@@ -75,6 +491,22 @@
           "full": "Images/KarvaChauth/index_1.jpeg",
           "fw": 1199,
           "fh": 1600
+        },
+        {
+          "thumb": "Images/KarvaChauth/thumbs/IMG_2484 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/KarvaChauth/IMG_2484 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/KarvaChauth/thumbs/IMG_2488 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/KarvaChauth/IMG_2488 2.jpg",
+          "fw": 1600,
+          "fh": 1200
         }
       ]
     },
@@ -88,6 +520,46 @@
           "w": 449,
           "h": 600,
           "full": "Images/Kids/index_1.jpeg",
+          "fw": 1199,
+          "fh": 1600
+        },
+        {
+          "thumb": "Images/Kids/thumbs/580d6473-0869-4730-b340-36a51487bbee 2.png",
+          "w": 450,
+          "h": 600,
+          "full": "Images/Kids/580d6473-0869-4730-b340-36a51487bbee 2.jpg",
+          "fw": 1200,
+          "fh": 1600
+        },
+        {
+          "thumb": "Images/Kids/thumbs/IMG_3670 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Kids/IMG_3670 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Kids/thumbs/IMG_3672 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Kids/IMG_3672 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Kids/thumbs/IMG_4134 2.png",
+          "w": 600,
+          "h": 450,
+          "full": "Images/Kids/IMG_4134 2.jpg",
+          "fw": 1600,
+          "fh": 1200
+        },
+        {
+          "thumb": "Images/Kids/thumbs/f0243253-fdb6-4bee-9354-f6e37f7108d1 2.png",
+          "w": 449,
+          "h": 600,
+          "full": "Images/Kids/f0243253-fdb6-4bee-9354-f6e37f7108d1 2.jpg",
           "fw": 1199,
           "fh": 1600
         }

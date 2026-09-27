@@ -4,6 +4,22 @@
 # Brand sheet, not gallery content
 Images/Sample/
 
+# Original camera files. Unedited 12MP+ originals, ~113MB. The site serves the cleaned
+# JPEGs in Images/<Category>/, so the raws never need to be published.
+Images/RawImages/
+
+# Client-review staging area. Cleaned, background-removed, categorised copies awaiting
+# sign-off. Work in progress, not site content - promote files into Images/<Category>/
+# only after review. Keeping it out of the repo also keeps it out of the Pages deploy.
+Staging/
+Staging-Sketches/
+
+# QA contact sheets generated while reviewing images (numbered cat_*.jpg / fin_*.jpg).
+cat_*.jpg
+fin_*.jpg
+g_*.jpg
+sheets/
+
 # Dev-only tooling. The site serves the committed data/manifest.json and thumbs, so a clone
 # does not need these - they stay on the machine that publishes.
 Build.command
