@@ -1,5 +1,5 @@
 {
-  "generated": "2026-09-27T17:37:01Z",
+  "generated": "2026-12-05T12:21:39Z",
   "thumbMax": 600,
   "thumbFormat": "png",
   "categories": [
@@ -461,6 +461,22 @@
           "full": "Images/Bridal/IMG_4545 2.jpg",
           "fw": 1600,
           "fh": 1200
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_4974.png",
+          "w": 450,
+          "h": 600,
+          "full": "Images/Bridal/IMG_4974.jpg",
+          "fw": 1200,
+          "fh": 1600
+        },
+        {
+          "thumb": "Images/Bridal/thumbs/IMG_4976.png",
+          "w": 450,
+          "h": 600,
+          "full": "Images/Bridal/IMG_4976.jpg",
+          "fw": 1200,
+          "fh": 1600
         }
       ]
     },
